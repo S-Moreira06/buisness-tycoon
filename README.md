@@ -8,7 +8,7 @@
 
 **Business Tycoon** est un idle-game mobile de gestion de patrimoine. Le but est simple : partir de rien, accumuler des ressources via des mécaniques de clic et de gestions d'evenements, et bâtir un empire financier en automatisant ses revenus et dominer le classement.
 
-> **Note** : Ce projet est un développement personnel en cours (WIP).
+> **Note** : Ce projet est un développement personnel . Pour des raisons techniques, ce projet est arrété! En route pour BuisnessTycoon2 Avec un vrai moteur de jeu!
 
 ---
 
